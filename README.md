@@ -27,6 +27,6 @@
 
 ### 📫 Connect with me
 - GitHub: https://github.com/deepthi2802
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn: https://www.linkedin.com/in/deepthi-devendran-52866a388
 
 ✨ Always learning, building and growing!
