@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there! 👋 I'm Deepthi
 
-<!--
-**deepthi2802/deepthi2802** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+🌱 Currently learning Java and Frontend Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Web Development and Open Source Contributions.
+
+🚀 Participating in open-source communities and exploring real-world projects.
+
+### 🛠️ Technologies & Tools
+- Java
+- C
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### 📌 Projects
+- NutriAI – AI-Based Personalized Nutrition Recommendation System
+- WordWise – English Vocabulary Learning Application
+
+### 🌟 Open Source
+- Contributor to QiskitIBMRuntime.jl
+- Interested in contributing to open-source projects.
+
+### 📫 Connect with me
+- GitHub: https://github.com/deepthi2802
+- LinkedIn: Add your LinkedIn URL here
+
+✨ Always learning, building and growing!
